@@ -1,0 +1,6 @@
+fastapi[standard]
+uuid
+httpx
+requests
+datetime
+logging
